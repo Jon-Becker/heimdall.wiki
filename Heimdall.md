@@ -15,15 +15,3 @@ This is the official Heimdall roadmap which outlines future improvements and the
 | ----------------- | ---------------------------------------------------- | -------------- | ---------------- | ---------------- |
 | Transaction Trace | Decodes transactions to show internals & call traces | @Jon-Becker    | In Progress      | <ul><li>[ ] Prototype</li><li>[ ] Testing</li><li>[ ] Release</li></ul>
 | Contract Monitor  | Set events to monitor on a per-contract basis.       | @Jon-Becker    | In Queue         | <ul><li>[ ] Prototype</li><li>[ ] Testing</li><li>[ ] Release</li></ul>
-
-___
-
-
-# Submodule Roadmap
-
-Roadmaps below are submitted by module collaborators which outline known issues and improvements, and an estimate to when they will be completed.
-
-## Decompiler Roadmap
-
-| Task              | Description                                          | Assigned To    | Current Status   | Checklist        |
-| ----------------- | ---------------------------------------------------- | -------------- | ---------------- | ---------------- |
