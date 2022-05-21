@@ -7,7 +7,7 @@ This is the official Heimdall roadmap which outlines future improvements and the
 
 | Task              | Description                                          | Assigned To    | Current Status   | Checklist        |
 | ----------------- | ---------------------------------------------------- | -------------- | ---------------- | ---------------- |
-| Update Script     | A module to allow users to update Heimdall to the newest GitHub version. | @Jon-Becker    | In Progress      | <ul><li>[ ] Prototype</li><li>[ ] Testing</li><li>[ ] Release</li></ul>
+| Update Script     | A module to allow users to update Heimdall to the newest GitHub version. | @Jon-Becker    | Abandoned, rely on PyPi      | <ul><li>[ ] Prototype</li><li>[ ] Testing</li><li>[ ] Release</li></ul>
 
 ## New Module Roadmap
 
