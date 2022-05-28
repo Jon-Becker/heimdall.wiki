@@ -9,7 +9,7 @@ Heimdall is an advanced and modular smart-contract toolkit which aims to make de
 ## Roadmaps
 Learn more about upcoming changes to your favorite modules on Heimdall.
 
-| Module     | Roadmap Link <img width=500/>                                                        |
+| Module     | Roadmap Link <img width=1000/>                                                       |
 | ---------- | ------------------------------------------------------------------------------------ |
 | Heimdall   | [Heimdall Roadmap](https://github.com/Jon-Becker/heimdall/wiki/Heimdall-Roadmap)     |
 | Decompiler | [Decompiler Roadmap](https://github.com/Jon-Becker/heimdall/wiki/Decompiler-Roadmap) |
